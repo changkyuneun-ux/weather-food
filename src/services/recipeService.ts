@@ -33,28 +33,9 @@ export function buildPrompt(weather: Weather, prefs: Preferences): string {
   return lines.join('\n')
 }
 
-const SCHEMA = {
-  type: 'object',
-  properties: {
-    dishes: {
-      type: 'array',
-      items: {
-        type: 'object',
-        properties: {
-          name: { type: 'string' },
-          weatherFitReason: { type: 'string' },
-          ingredients: { type: 'array', items: { type: 'string' } },
-          steps: { type: 'array', items: { type: 'string' } },
-        },
-        required: ['name', 'weatherFitReason', 'ingredients', 'steps'],
-        additionalProperties: false,
-      },
-    },
-  },
-  required: ['dishes'],
-  additionalProperties: false,
-} as const
-
+// 참고: 이 앱이 쓰는 SDK 버전은 messages.create의 output_config(json_schema)를
+// 타입으로 지원하지 않아, 스키마 강제 대신 프롬프트에 JSON 형식을 명시하고
+// parseRecipes에서 구조를 검증하는 방식을 사용한다.
 function parseRecipes(text: string): Recipe[] {
   let data: unknown
   try {

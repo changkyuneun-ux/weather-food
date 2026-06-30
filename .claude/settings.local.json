@@ -6,7 +6,10 @@
       "Bash(git init *)",
       "Bash(printf \"node_modules/\\\\n.env.local\\\\ndist/\\\\n\")",
       "Bash(git add *)",
-      "Bash(git commit -q -m 'Add design doc for weather-food recommendation app *)"
+      "Bash(git commit -q -m 'Add design doc for weather-food recommendation app *)",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(git commit -q -m 'Add implementation plan for weather-food app *)"
     ]
   }
 }

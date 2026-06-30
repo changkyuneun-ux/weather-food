@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"/Users/changkyuneun/날씨와 음식\")",
+      "Bash(git status *)",
+      "Bash(git init *)",
+      "Bash(printf \"node_modules/\\\\n.env.local\\\\ndist/\\\\n\")",
+      "Bash(git add *)",
+      "Bash(git commit -q -m 'Add design doc for weather-food recommendation app *)"
+    ]
+  }
+}

@@ -9,7 +9,16 @@
       "Bash(git commit -q -m 'Add design doc for weather-food recommendation app *)",
       "Skill(claude-api)",
       "Skill(claude-api:*)",
-      "Bash(git commit -q -m 'Add implementation plan for weather-food app *)"
+      "Bash(git commit -q -m 'Add implementation plan for weather-food app *)",
+      "Bash(cat .superpowers/sdd/progress.md)",
+      "Bash(ls /Users/changkyuneun/.claude/plugins/cache/superpowers-marketplace/superpowers/6.0.3/skills/subagent-driven-development/scripts/)",
+      "Bash(npm --version)",
+      "Bash(npm create *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git commit -q -m 'Update local Claude Code permission allowlist *)"
     ]
   }
 }

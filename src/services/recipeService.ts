@@ -37,9 +37,14 @@ export function buildPrompt(weather: Weather, prefs: Preferences): string {
 // 타입으로 지원하지 않아, 스키마 강제 대신 프롬프트에 JSON 형식을 명시하고
 // parseRecipes에서 구조를 검증하는 방식을 사용한다.
 function parseRecipes(text: string): Recipe[] {
+  // 모델이 JSON을 코드펜스(```json …```)나 앞뒤 설명 문장으로 감쌀 수 있으므로
+  // 가장 바깥 중괄호 구간만 추출해 파싱한다.
+  const start = text.indexOf('{')
+  const end = text.lastIndexOf('}')
+  const json = start !== -1 && end > start ? text.slice(start, end + 1) : text
   let data: unknown
   try {
-    data = JSON.parse(text)
+    data = JSON.parse(json)
   } catch {
     throw new Error('추천 결과를 해석하지 못했어요. 다시 시도해 주세요.')
   }
